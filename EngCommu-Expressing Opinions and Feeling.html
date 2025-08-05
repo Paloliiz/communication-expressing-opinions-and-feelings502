@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การแสดงความคิดเห็นและความรู้สึก (Expressing Opinions & Feelings)</title>
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #333;
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap');
+        .slideshow-container {
+            width: 100%;
+            max-width: 1000px;
+            background-color: white;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            border-radius: 12px;
+            overflow: hidden;
+            position: relative;
+            min-height: 700px;
+        }
+        .mySlides {
+            display: none;
+            padding: 50px 70px;
+            box-sizing: border-box;
+            animation: fadeIn 1s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .slide-title {
+            color: #1a535c;
+            text-align: center;
+            font-size: 3em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .slide-subtitle {
+            color: #4CAF50;
+            font-size: 2.2em;
+            border-bottom: 3px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-top: 30px;
+            font-weight: 700;
+        }
+        .topic-heading {
+            font-size: 1.5em;
+            color: #555;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        ul, ol {
+            line-height: 1.8;
+            font-size: 1.2em;
+            padding-left: 30px;
+        }
+        ul li, ol li {
+            margin-bottom: 8px;
+        }
+        .prev, .next {
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            width: auto;
+            padding: 20px;
+            margin-top: -30px;
+            color: white;
+            font-weight: bold;
+            font-size: 24px;
+            transition: 0.6s ease;
+            border-radius: 0 5px 5px 0;
+            user-select: none;
+            background-color: rgba(26, 83, 92, 0.6);
+        }
+        .next {
+            right: 0;
+            border-radius: 5px 0 0 5px;
+        }
+        .prev:hover, .next:hover {
+            background-color: rgba(26, 83, 92, 0.9);
+        }
+        .slide-number {
+            color: #f2f2f2;
+            font-size: 14px;
+            padding: 10px 15px;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            background-color: rgba(26, 83, 92, 0.5);
+            border-top-right-radius: 8px;
+        }
+        .solution-container {
+            margin-top: 25px;
+            border-left: 5px solid #4CAF50;
+            padding-left: 20px;
+            background-color: #f6fbf8;
+            border-radius: 8px;
+        }
+        .solution-button, .explanation-button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1em;
+            margin-top: 15px;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+        .solution-button:hover, .explanation-button:hover {
+            background-color: #45a049;
+        }
+        .solution-content, .explanation-content {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            border-top: 1px dashed #ccc;
+            animation: fadeIn 0.8s;
+        }
+        .solution-content p, .explanation-content p {
+            margin: 5px 0;
+            font-style: italic;
+            color: #555;
+            font-size: 1.2em;
+        }
+        .solution-explanation, .explanation-text {
+            font-size: 1.1em;
+            color: #777;
+            margin-top: 10px;
+        }
+        .exercise-text {
+            font-size: 1.2em;
+            margin: 15px 0;
+        }
+        .highlight {
+            color: #1a535c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="slideshow-container">
+
+    <div class="mySlides">
+        <h1 class="slide-title">ภาษาอังกฤษเพื่อการสื่อสาร 1</h1>
+        <h2 class="slide-subtitle" style="text-align: center;">การแสดงความคิดเห็นและความรู้สึก<br>(Expressing Opinions & Feelings)</h2>
+        <p style="text-align: center; font-size: 1.5em; margin-top: 50px;"><strong></strong></p>
+        <button class="explanation-button" onclick="toggleExplanation('exp1')">คำอธิบาย</button>
+        <div id="exp1" class="explanation-content">
+            <p>💡 สไลด์นี้เป็นหน้าแรกของบทเรียนซึ่งเราจะมาเรียนรู้วิธีการแสดงความคิดเห็นและความรู้สึกในภาษาอังกฤษ **เป็นการปูพื้นฐาน** ที่สำคัญสำหรับการสื่อสารค่ะ</p>
+        </div>
+    </div>
+
+    <div class="mySlides">
+        <h2 class="slide-subtitle">การแสดงความคิดเห็น (Expressing Opinions)</h2>
+        
+        <h3 class="topic-heading">✔ ความเห็นด้วย (Agreement)</h3>
+        <ul>
+            <li>**I think...** - ฉันคิดว่า....</li>
+            <li>**In my opinion...** - ในความคิดของฉัน...</li>
+            <li>**I believe...** - ฉันเชื่อว่า....</li>
+            <li>**I agree with...** - ฉันเห็นด้วยกับ....</li>
+            <li>**I'm convinced that...** - ฉันเชื่อมั่นว่า...</li>
+        </ul>
+        <button class="explanation-button" onclick="toggleExplanation('exp2_1')">คำอธิบาย</button>
+        <div id="exp2_1" class="explanation-content">
+            <p>📝 **สิ่งสำคัญที่ต้องรู้:**<br>
+            - **ระดับความเชื่อมั่น:** สำนวนเหล่านี้มีระดับความเชื่อมั่นต่างกัน **"I think..."** เป็นการแสดงความเห็นทั่วไป แต่ **"I'm convinced that..."** จะสื่อถึงความเชื่อมั่นที่หนักแน่นกว่า<br>
+            - **ความสุภาพ:** การแสดงความเห็นด้วยเป็นวิธีสร้างความสัมพันธ์ที่ดีในการสนทนาค่ะ</p>
+        </div>
+
+        <h3 class="topic-heading">❓ ความเห็นที่ไม่แน่นอน (Uncertain Opinions)</h3>
+        <ul>
+            <li>**I'm not sure if...** - ฉันไม่แน่ใจว่า...</li>
+            <li>**I guess...** - ฉันเดาว่า....</li>
+            <li>**It seems to me that...** - ดูเหมือนว่า...</li>
+            <li>**Maybe...** - บางที...</li>
+        </ul>
+        <button class="explanation-button" onclick="toggleExplanation('exp2_2')">คำอธิบาย</button>
+        <div id="exp2_2" class="explanation-content">
+            <p>🤔 สำนวนเหล่านี้ใช้เมื่อเรา **ยังไม่มีความเห็นที่หนักแน่น** หรือต้องการแสดงความเห็นแบบกลางๆ **ใช้เพื่อเปิดให้มีการสนทนาต่อ** และแสดงความสุภาพว่าเราพร้อมที่จะรับฟังความคิดเห็นอื่นๆ ค่ะ</p>
+        </div>
+        
+        <h3 class="topic-heading">❌ ความไม่เห็นด้วย (Disagreement)</h3>
+        <ul>
+            <li>**I don't think...** - ฉันไม่คิดว่า...</li>
+            <li>**I disagree with...** - ฉันไม่เห็นด้วยกับ...</li>
+            <li>**I don't believe...** - ฉันไม่เชื่อว่า....</li>
+        </ul>
+        <button class="explanation-button" onclick="toggleExplanation('exp2_3')">คำอธิบาย</button>
+        <div id="exp2_3" class="explanation-content">
+            <p>⚠️ **ข้อควรระวัง:**<br>
+            - **ใช้ภาษาที่สุภาพ:** การแสดงความไม่เห็นด้วยควรใช้คำพูดที่นุ่มนวล เช่น **"I don't think..."** จะสุภาพกว่า **"I disagree."** โดยตรง<br>
+            - **ให้เหตุผลประกอบ:** ควรแนะนำให้นักเรียนอธิบายเหตุผลของความไม่เห็นด้วย เพื่อให้การสนทนาเป็นไปอย่างสร้างสรรค์</p>
+        </div>
+    </div>
+
+    <div class="mySlides">
+        <h2 class="slide-subtitle">การแสดงความรู้สึก (Expressing Feelings)</h2>
+        
+        <h3 class="topic-heading">😊 ความรู้สึกเชิงบวก (Positive Feelings)</h3>
+        <ul>
+            <li>**I'm happy/excited about...** - ฉันมีความสุข/ตื่นเต้นกับ...</li>
+            <li>**I love/enjoy...** - ฉันรัก/ชอบ....</li>
+            <li>**I'm pleased with...** - ฉันพอใจกับ....</li>
+            <li>**I'm proud of...** - ฉันภูมิใจใน....</li>
+        </ul>
+        <button class="explanation-button" onclick="toggleExplanation('exp3_1')">คำอธิบาย</button>
+        <div id="exp3_1" class="explanation-content">
+            <p>👍 สำนวนเหล่านี้เหมาะสำหรับใช้ **บอกเล่าความรู้สึกดีๆ** ที่มีต่อสิ่งต่างๆ เช่น เมื่อเพื่อนได้คะแนนดี เราอาจจะพูดว่า **"I'm so proud of you!"** ซึ่งจะช่วยสร้างบรรยากาศที่ดีในการสื่อสารค่ะ</p>
+        </div>
+        
+        <h3 class="topic-heading">😢 ความรู้สึกเชิงลบ (Negative Feelings)</h3>
+        <ul>
+            <li>**I'm sad/disappointed about...** - ฉันเศร้า/ผิดหวังกับ....</li>
+            <li>**I hate/dislike...** - ฉันเกลียด/ไม่ชอบ...</li>
+            <li>**I'm worried about...** - ฉันกังวลเกี่ยวกับ.....</li>
+            <li>**I'm angry about...** - ฉันโกรธเกี่ยวกับ...</li>
+        </ul>
+        <button class="explanation-button" onclick="toggleExplanation('exp3_2')">คำอธิบาย</button>
+        <div id="exp3_2" class="explanation-content">
+            <p>👎 ควรแนะนำให้นักเรียนใช้สำนวนเหล่านี้ **อย่างระมัดระวัง** และควรอธิบายเหตุผลของความรู้สึกนั้นๆ เพื่อไม่ให้ผู้อื่นเข้าใจผิด เช่น **"I'm worried about the exam because I didn't study."** เป็นต้นค่ะ</p>
+        </div>
+    </div>
+
+    <div class="mySlides">
+        <h2 class="slide-subtitle">โครงสร้างประโยคสำคัญ (Sentence Structures)</h2>
+        
+        <h3 class="topic-heading">Pattern 1: Opinion Phrase + Subject + Verb</h3>
+        <ul>
+            <li><span class="highlight">I think</span> <span class="highlight">football</span> <span class="highlight">is</span> <span class="highlight">exciting.</span></li>
+            <li><span class="highlight">In my opinion,</span> <span class="highlight">studying</span> <span class="highlight">is</span> <span class="highlight">important.</span></li>
+        </ul>
+        <button class="explanation-button" onclick="toggleExplanation('exp4_1')">คำอธิบาย</button>
+        <div id="exp4_1" class="explanation-content">
+            <p>✏️ โครงสร้างนี้เป็น **พื้นฐาน** ที่สุดในการแสดงความคิดเห็นค่ะ<br>
+            - **ขึ้นต้นด้วย:** สำนวนบอกความคิดเห็น<br>
+            - **ตามด้วย:** ประโยคสมบูรณ์ (Subject + Verb + Object/Complement) **ที่ต้องการแสดงความคิดเห็น**</p>
+        </div>
+        
+        <h3 class="topic-heading">Pattern 2: I + feeling verb + object/situation</h3>
+        <ul>
+            <li><span class="highlight">I love chocolate ice cream.</span></li>
+            <li><span class="highlight">I hate getting up early.</span></li>
+        </ul>
+        <button class="explanation-button" onclick="toggleExplanation('exp4_2')">คำอธิบาย</button>
+        <div id="exp4_2" class="explanation-content">
+            <p>💡 โครงสร้างนี้เน้นการใช้ **คำกริยาที่บอกความรู้สึกโดยตรง (Feeling Verbs)** เช่น love, hate, enjoy, dislike<br>
+            - **ข้อดี:** ใช้ได้ง่ายและสื่อความหมายได้ชัดเจน<br>
+            - **ข้อควรระวัง:** ประโยคจะสั้นและตรงไปตรงมา ควรใช้ในสถานการณ์ที่ไม่เป็นทางการมากนักค่ะ</p>
+        </div>
+        
+        <h3 class="topic-heading">Pattern 3: Subject + makes/make + me + feeling adjective</h3>
+        <ul>
+            <li><span class="highlight">Horror movies make me scared.</span></li>
+            <li><span class="highlight">Music makes me happy.</span></li>
+        </ul>
+        <button class="explanation-button" onclick="toggleExplanation('exp4_3')">คำอธิบาย</button>
+        <div id="exp4_3" class="explanation-content">
+            <p>🎯 โครงสร้างนี้มีประโยชน์มากเมื่อต้องการ **อธิบายเหตุและผล** ของความรู้สึก<br>
+            - **อธิบายว่า:** **"อะไร"** (Subject) **ทำให้เรา** (me) **"รู้สึกอย่างไร"** (feeling adjective)<br>
+            - **ใช้ได้หลากหลาย:** สามารถใช้กับคน สัตว์ สิ่งของ หรือสถานการณ์ต่างๆ ได้ เช่น **"His joke makes me laugh."** ค่ะ</p>
+        </div>
+    </div>
+
+    <div class="mySlides">
+        <h2 class="slide-subtitle">แบบฝึกหัด - A. เติมคำในช่องว่าง</h2>
+        <p>เติมคำหรือวลีที่เหมาะสมลงในช่องว่างเพื่อให้ประโยคสมบูรณ์</p>
+
+        <div class="exercise-text">
+            <p>1. A: I think the new cafeteria food is really good.</p>
+            <p>B: I totally __________ (agree / disagree). It tastes so much better now.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q1')">เฉลยและคำอธิบาย</button>
+        <div id="q1" class="solution-content">
+            <p><strong>เฉลย:</strong> agree</p>
+            <p class="solution-explanation">ดูที่ประโยคหลังคำตอบค่ะ B บอกว่า **"It tastes so much better now."** (มันรสชาติดีขึ้นมาก) ซึ่งแสดงความเห็นด้วยกับ A</p>
+        </div>
+        
+        <div class="exercise-text">
+            <p>2. A: I just heard that our final exam is next week!</p>
+            <p>B: I'm so __________ (excited / worried)! I haven't even started studying.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q2')">เฉลยและคำอธิบาย</button>
+        <div id="q2" class="solution-content">
+            <p><strong>เฉลย:</strong> worried</p>
+            <p class="solution-explanation">ดูที่ประโยคหลังค่ะ B บอกว่า **"I haven't even started studying."** (ยังไม่ได้เริ่มอ่านหนังสือ) ซึ่งทำให้เกิดความกังวล</p>
+        </div>
+
+        <div class="exercise-text">
+            <p>3. A: The movie was so sad. I almost cried.</p>
+            <p>B: I know! I felt so __________ (happy / sad) for the main character.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q3')">เฉลยและคำอธิบาย</button>
+        <div id="q3" class="solution-content">
+            <p><strong>เฉลย:</strong> sad</p>
+            <p class="solution-explanation">A บอกว่าหนัง **"so sad"** (เศร้ามาก) และเกือบร้องไห้ ดังนั้นความรู้สึกที่เหมาะสมก็คือ **"sad"** นั่นเองค่ะ</p>
+        </div>
+
+        <div class="exercise-text">
+            <p>4. A: What do you think about the new school uniforms?</p>
+            <p>B: In my __________ (opinion / emotion), they look much more modern.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q4')">เฉลยและคำอธิบาย</button>
+        <div id="q4" class="solution-content">
+            <p><strong>เฉลย:</strong> opinion</p>
+            <p class="solution-explanation">สำนวน **"In my..."** มักจะตามด้วยคำว่า **"opinion"** เพื่อแสดงความคิดเห็นส่วนตัวค่ะ</p>
+        </div>
+
+        <div class="exercise-text">
+            <p>5. A: I can't believe we have to do another group project.</p>
+            <p>B: I know. I'm so __________ (happy / frustrated) about it.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q5')">เฉลยและคำอธิบาย</button>
+        <div id="q5" class="solution-content">
+            <p><strong>เฉลย:</strong> frustrated</p>
+            <p class="solution-explanation">ประโยค A ที่บ่นว่า **"I can't believe we have to do another group project."** แสดงให้เห็นถึงความรู้สึกหงุดหงิด จึงใช้คำว่า **"frustrated"**</p>
+        </div>
+        <button class="explanation-button" onclick="toggleExplanation('exp5')">คำอธิบายเพิ่มเติม</button>
+        <div id="exp5" class="explanation-content">
+            <p>สไลด์แบบฝึกหัดนี้ออกแบบมาให้นักเรียนมีส่วนร่วม โดยการกดปุ่มเพื่อดูเฉลยทีละข้อ ซึ่งจะช่วยให้ครูสามารถอธิบายและให้นักเรียนตอบคำถามได้ทีละส่วน ช่วยให้เข้าใจได้ดีขึ้นค่ะ</p>
+        </div>
+    </div>
+
+    <div class="mySlides">
+        <h2 class="slide-subtitle">แบบฝึกหัด - B. จับคู่สถานการณ์กับสำนวน</h2>
+        <p>จับคู่สถานการณ์ (Situations) กับประโยคแสดงความคิดเห็นหรือความรู้สึก (Expressions) ที่เหมาะสม</p>
+
+        <div class="exercise-text">
+            <p><strong>สถานการณ์ (Situations)</strong></p>
+            <ol type="1">
+                <li>Your friend just won a lottery.</li>
+                <li>You think that the Earth is round.</li>
+                <li>You are very tired from a long day.</li>
+                <li>You don't agree with your friend's idea.</li>
+                <li>Your favorite football team lost the final game.</li>
+            </ol>
+        </div>
+
+        <div class="exercise-text">
+            <p><strong>สำนวน (Expressions)</strong></p>
+            <ul>
+                <li>A. "That's not how I see it."</li>
+                <li>B. "I feel so happy for you!"</li>
+                <li>C. "I'm so exhausted."</li>
+                <li>D. "I believe that the Earth is round."</li>
+                <li>E. "I'm disappointed with the result."</li>
+            </ul>
+        </div>
+        
+        <button class="solution-button" onclick="toggleSolution('q6')">เฉลยและคำอธิบาย</button>
+        <div id="q6" class="solution-content">
+            <p><strong>เฉลย:</strong></p>
+            <p>1. B. "I feel so happy for you!"</p>
+            <p>2. D. "I believe that the Earth is round."</p>
+            <p>3. C. "I'm so exhausted."</p>
+            <p>4. A. "That's not how I see it."</p>
+            <p>5. E. "I'm disappointed with the result."</p>
+            <p class="solution-explanation">🔍 แบบฝึกหัดนี้ช่วยให้นักเรียนฝึกเชื่อมโยงสถานการณ์กับสำนวนที่ถูกต้อง เช่น ข้อ 1 สถานการณ์ที่เพื่อนถูกหวย **"won a lottery"** ควรแสดงความยินดี **"I feel so happy for you!"**</p>
+        </div>
+    </div>
+
+    <div class="mySlides">
+        <h2 class="slide-subtitle">แบบฝึกหัด - C. เติมบทสนทนาให้สมบูรณ์</h2>
+        <p>เติมบทสนทนาในช่องว่างให้สมบูรณ์ โดยใช้สำนวนการแสดงความคิดเห็นหรือความรู้สึกที่เรียนไป</p>
+
+        <div class="exercise-text">
+            <p>1. A: I think the new policy is a bad idea.</p>
+            <p>B: I don't __________ with that. I believe it will help us a lot.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q7')">เฉลยและคำอธิบาย</button>
+        <div id="q7" class="solution-content">
+            <p><strong>เฉลย:</strong> agree</p>
+            <p class="solution-explanation">B บอกว่า **"I believe it will help us a lot."** ซึ่งแสดงความเห็นต่างจาก A ดังนั้นจึงต้องใช้ **"don't agree"**</p>
+        </div>
+        
+        <div class="exercise-text">
+            <p>2. A: I'm so __________ for my birthday party this weekend!</p>
+            <p>B: I'm glad to hear that! What are you doing?</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q8')">เฉลยและคำอธิบาย</button>
+        <div id="q8" class="solution-content">
+            <p><strong>เฉลย:</strong> excited</p>
+            <p class="solution-explanation">การเตรียมตัวสำหรับงานปาร์ตี้วันเกิดเป็นเรื่องที่น่าตื่นเต้น คำว่า **"excited"** จึงเหมาะสมที่สุดค่ะ</p>
+        </div>
+
+        <div class="exercise-text">
+            <p>3. A: In my __________ , pizza is the best food in the world.</p>
+            <p>B: I totally agree!</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q9')">เฉลยและคำอธิบาย</button>
+        <div id="q9" class="solution-content">
+            <p><strong>เฉลย:</strong> opinion</p>
+            <p class="solution-explanation">สำนวน **"In my..."** ควรตามด้วย **"opinion"** เพื่อแสดงความคิดเห็นส่วนตัวค่ะ</p>
+        </div>
+        
+        <div class="exercise-text">
+            <p>4. A: I'm a little __________ with my new phone. It keeps freezing.</p>
+            <p>B: Oh, that's not good. You should take it back to the store.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q10')">เฉลยและคำอธิบาย</button>
+        <div id="q10" class="solution-content">
+            <p><strong>เฉลย:</strong> frustrated</p>
+            <p class="solution-explanation">อาการโทรศัพท์ **"keeps freezing"** (ค้างบ่อยๆ) ทำให้รู้สึกหงุดหงิดหรือรำคาญ จึงใช้ **"frustrated"**</p>
+        </div>
+
+        <div class="exercise-text">
+            <p>5. A: I just heard we have a surprise quiz today.</p>
+            <p>B: Oh no! I'm so __________! I didn't study at all.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q11')">เฉลยและคำอธิบาย</button>
+        <div id="q11" class="solution-content">
+            <p><strong>เฉลย:</strong> worried</p>
+            <p class="solution-explanation">การมีสอบแบบไม่ทันตั้งตัวโดยที่ **"didn't study at all"** (ไม่ได้อ่านเลย) ทำให้เกิดความกังวล จึงใช้ **"worried"**</p>
+        </div>
+    </div>
+    
+    <div class="mySlides">
+        <h2 class="slide-subtitle">แบบฝึกหัด - D. สร้างประโยค</h2>
+        <p>จากคำและวลีที่กำหนดให้ ให้สร้างประโยคแสดงความคิดเห็นหรือความรู้สึกที่สมบูรณ์</p>
+
+        <div class="exercise-text">
+            <p>1. I feel / with / the new school rules / frustrated.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q12')">เฉลยและคำอธิบาย</button>
+        <div id="q12" class="solution-content">
+            <p><strong>เฉลย:</strong> I feel frustrated with the new school rules.</p>
+            <p class="solution-explanation">เรียงคำตามโครงสร้าง **"I feel + adjective + with + noun"**</p>
+        </div>
+
+        <div class="exercise-text">
+            <p>2. In my opinion / learning English / is a fun challenge.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q13')">เฉลยและคำอธิบาย</button>
+        <div id="q13" class="solution-content">
+            <p><strong>เฉลย:</strong> In my opinion, learning English is a fun challenge.</p>
+            <p class="solution-explanation">เรียงคำตามโครงสร้าง **"Opinion Phrase + Subject + Verb"**</p>
+        </div>
+
+        <div class="exercise-text">
+            <p>3. I don't agree / that online classes / are as good as / in-person classes.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q14')">เฉลยและคำอธิบาย</button>
+        <div id="q14" class="solution-content">
+            <p><strong>เฉลย:</strong> I don't agree that online classes are as good as in-person classes.</p>
+            <p class="solution-explanation">เรียงคำตามโครงสร้าง **"I don't agree that..."** เพื่อแสดงความไม่เห็นด้วย</p>
+        </div>
+
+        <div class="exercise-text">
+            <p>4. I'm so / I passed the test / glad / that.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q15')">เฉลยและคำอธิบาย</button>
+        <div id="q15" class="solution-content">
+            <p><strong>เฉลย:</strong> I'm so glad that I passed the test.</p>
+            <p class="solution-explanation">เรียงคำตามโครงสร้าง **"I'm so glad that..."** เพื่อแสดงความรู้สึกดีใจ</p>
+        </div>
+
+        <div class="exercise-text">
+            <p>5. I believe that / hard work / is the key / to success.</p>
+        </div>
+        <button class="solution-button" onclick="toggleSolution('q16')">เฉลยและคำอธิบาย</button>
+        <div id="q16" class="solution-content">
+            <p><strong>เฉลย:</strong> I believe that hard work is the key to success.</p>
+            <p class="solution-explanation">เรียงคำตามโครงสร้าง **"I believe that..."** เพื่อแสดงความเชื่อมั่นค่ะ</p>
+        </div>
+    </div>
+    
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+    <div class="slide-number"></div>
+
+</div>
+
+<script>
+    let slideIndex = 1;
+    showSlides(slideIndex);
+
+    function plusSlides(n) {
+      showSlides(slideIndex += n);
+    }
+
+    function showSlides(n) {
+      let i;
+      let slides = document.getElementsByClassName("mySlides");
+      let slideNumbers = document.querySelector(".slide-number");
+      if (n > slides.length) {slideIndex = 1}    
+      if (n < 1) {slideIndex = slides.length}
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";  
+      }
+      slides[slideIndex-1].style.display = "block";
+      slideNumbers.innerHTML = "Slide " + slideIndex + " of " + slides.length;
+    }
+
+    function toggleSolution(id) {
+        let solution = document.getElementById(id);
+        if (solution.style.display === "block") {
+            solution.style.display = "none";
+        } else {
+            solution.style.display = "block";
+        }
+    }
+
+    function toggleExplanation(id) {
+        let explanation = document.getElementById(id);
+        if (explanation.style.display === "block") {
+            explanation.style.display = "none";
+        } else {
+            explanation.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
